@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv/
+.venv/
+venv_server/
+
+# local configuration, keys and logs
+config.json
+secrets.json
+.env
+*.log
+*.log.*
+*.bak_*

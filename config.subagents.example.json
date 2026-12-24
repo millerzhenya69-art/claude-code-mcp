@@ -1,0 +1,14 @@
+{
+  "subagents": {
+    "providers": [
+      {"name": "gemini-1", "type": "gemini", "model": "gemini-4-hydrogen"},
+      {"name": "gemini-2", "type": "gemini", "model": "gemini-4-hydrogen"},
+      {"name": "luna", "type": "openai", "base_url": "https://api.experientiallabs.ai/v1", "model": "gpt-6-luna"}
+    ],
+    "max_agents": 8,
+    "max_parallel": 6,
+    "max_parallel_per_provider": 2,
+    "timeout_s": 120,
+    "max_steps": 8
+  }
+}

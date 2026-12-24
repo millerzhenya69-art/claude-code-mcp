@@ -1,0 +1,28 @@
+{
+  "allowed_roots": [
+    "C:\\path\\to\\your\\projects"
+  ],
+  "allowed_download_hosts": [
+    "github.com",
+    "raw.githubusercontent.com",
+    "objects.githubusercontent.com",
+    "codeload.github.com",
+    "release-assets.githubusercontent.com",
+    "download.jetbrains.com",
+    "code.visualstudio.com",
+    "aka.ms",
+    "visualstudio.microsoft.com",
+    "nodejs.org",
+    "python.org",
+    "pypi.org",
+    "files.pythonhosted.org",
+    "registry.npmjs.org",
+    "repo.maven.apache.org",
+    "maven.fabricmc.net"
+  ],
+  "max_read_bytes": 1048576,
+  "max_download_bytes": 104857600,
+  "command_timeout_ms": 120000,
+  "default_project": null,
+  "projects": {}
+}
